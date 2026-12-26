@@ -21,10 +21,10 @@ class exif_gps_Core {
   protected static $exif_keys;
 
   static function extract($item) {
-    $keys = array();
+    $keys = [];
     // Extract Latitude and Longitude from the image (if they exist).
     if ($item->is_photo() && $item->mime_type == "image/jpeg") {
-      $data = array();
+      $data = [];
       require_once(MODPATH . "exif/lib/exif.php");
       $exif_raw = read_exif_data_raw($item->file_path(), false);
       if (isset($exif_raw['ValidEXIFData'])) {
@@ -59,14 +59,12 @@ class exif_gps_Core {
 
   private static function _keys() {
     // EXIF fields to extract.
-    if (!isset(self::$exif_keys)) {
-      self::$exif_keys = array(
-        "Latitude Reference"     => array("GPS",    "Latitude Reference",       t("GPS: Latitude Reference"), ),
-        "Longitude Reference"    => array("GPS",    "Longitude Reference",      t("GPS: Longitude Reference"),),
-        "Latitude"        => array("GPS",    "Latitude",          t("GPS: Latitude"),    ),
-        "Longitude"       => array("GPS",    "Longitude",         t("GPS: Longitude"),   )
-      );
-    }
+    self::$exif_keys ??= [
+      "Latitude Reference"     => ["GPS",    "Latitude Reference",       t("GPS: Latitude Reference"), ],
+      "Longitude Reference"    => ["GPS",    "Longitude Reference",      t("GPS: Longitude Reference"),],
+      "Latitude"        => ["GPS",    "Latitude",          t("GPS: Latitude"),    ],
+      "Longitude"       => ["GPS",    "Longitude",         t("GPS: Longitude"),   ]
+    ];
     return self::$exif_keys;
   }
 }

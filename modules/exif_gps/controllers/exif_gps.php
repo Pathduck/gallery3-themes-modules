@@ -61,7 +61,7 @@ class EXIF_GPS_Controller extends Controller {
 
   public function map($map_type, $type_id) {
     // Map all items in the specified album or user.
-    // Valid values for $map_type are "album" or "user", $type_id is either an 
+    // Valid values for $map_type are "album" or "user", $type_id is either an
     //   album id# or a user id#.
 
     // If the user can't view maps, throw a 404 error.
@@ -92,7 +92,7 @@ class EXIF_GPS_Controller extends Controller {
     }
 
     // Set up breadcrumbs.
-    $breadcrumbs = array();
+    $breadcrumbs = [];
     if ($map_type == "album") {
       $counter = 0;
       $breadcrumbs[] = Breadcrumb::instance(t("Map"), url::site("exif_gps/map/album/{$type_id}"))->set_last();
@@ -112,7 +112,7 @@ class EXIF_GPS_Controller extends Controller {
     // Set up and display the actual page.
     $template = new Theme_View("page.html", "other", "EXIF_GPS_MAP");
     $template->page_title = t("Gallery :: Map");
-    $template->set_global(array("breadcrumbs" => $breadcrumbs));
+    $template->set_global(["breadcrumbs" => $breadcrumbs]);
     $template->content = new View("exif_gps_map.html");
     if ($map_title == "") {
       $template->content->title = t("Map");

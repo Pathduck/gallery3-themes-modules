@@ -31,7 +31,7 @@ class exif_gps_event_Core {
       site_status::warning(
         t("The EXIF_GPS module requires the EXIF module.  " .
           "<a href=\"%url\">Activate the EXIF module now</a>",
-          array("url" => html::mark_clean(url::site("admin/modules")))),
+          ["url" => html::mark_clean(url::site("admin/modules"))]),
         "exif_gps_needs_exif");
     } else {
       site_status::clear("exif_gps_needs_exif");
@@ -77,7 +77,7 @@ class exif_gps_event_Core {
       db::build()
         ->delete("exif_coordinates")
         ->where("item_id", "=", $item->id)
-        ->execute();	
+        ->execute();
     } else {
       $record = ORM::factory("exif_coordinate")->where("item_id", "=", $item->id)->find();
       if (!$record->loaded()) {
@@ -269,6 +269,6 @@ class exif_gps_event_Core {
     $v->user_id = $data->user->id;
     $v->items_count = $items_count;
     $v->google_map_key = module::get_var("exif_gps", "googlemap_api_key");
-    $data->content[] = (object) array("title" => t("Photo Map"), "view" => $v);
+    $data->content[] = (object) ["title" => t("Photo Map"), "view" => $v];
   }
 }
