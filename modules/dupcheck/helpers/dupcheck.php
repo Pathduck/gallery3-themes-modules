@@ -19,7 +19,7 @@
  */
 
 class Dupcheck_Core {
-  public static function stats() {
+  static function stats() {
     $missing_md5s = db::build()
       ->select("items.id")
       ->from("items")
@@ -39,7 +39,7 @@ class Dupcheck_Core {
     return [$missing_md5s, $total_items, $percent];
   }
 
-  public static function grabmd5($item) {
+  static function grabmd5($item) {
     if($item->is_photo()){
       $file_md5 = md5_file($item->file_path());
       $dupcheck = ORM::factory("fullsize_md5sum")
@@ -63,7 +63,7 @@ class Dupcheck_Core {
     }
   }
 
-  public static function updatemd5($item) {
+  static function updatemd5($item) {
     if($item->is_photo()){
       $file_md5 = md5_file($item->file_path());
 // Error check for bad md5sum?
@@ -76,7 +76,7 @@ class Dupcheck_Core {
     }
   }
 
-  public static function check_index() {
+  static function check_index() {
     [$remaining] = dupcheck::stats();
     if ($remaining) {
       site_status::warning(

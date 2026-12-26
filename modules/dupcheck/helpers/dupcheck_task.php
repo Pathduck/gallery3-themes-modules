@@ -19,7 +19,7 @@
  */
 
 class Dupcheck_task_Core {
-  public static function available_tasks() {
+  static function available_tasks() {
     // Automatically delete extra md5sums whenever the maintance screen is loaded.
     db::build()
       ->delete("fullsize_md5sums")
@@ -50,7 +50,7 @@ class Dupcheck_task_Core {
                  ->severity($remaining ? log::WARNING : log::SUCCESS)];
   }
 
-  public static function update_md5s($task) {
+  static function update_md5s($task) {
     $completed = $task->get("completed", 0);
     $start = microtime(true);
     foreach (ORM::factory("item")

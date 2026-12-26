@@ -1,10 +1,10 @@
 <?php defined("SYSPATH") or die("No direct script access.");
 class user_info_block_Core {
-  public static function get_admin_list() {
+  static function get_admin_list() {
     return ["user_info" => t("User Information")];
   }
 
-  public static function get($block_id) {
+  static function get($block_id) {
     $block = new Block();
     switch ($block_id) {
     case "user_info":

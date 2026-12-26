@@ -84,13 +84,13 @@ class Admin_Movie_Tools_Controller extends Admin_Controller {
     return $form;
   }
 
-  public function _validate_extract_frame_time($input) {
+  function _validate_extract_frame_time($input) {
     if ($input->value < 0) {
       $input->add_error("valid_min", true);
     }
   }
 
-  public function _validate_custom_formats($input) {
+  function _validate_custom_formats($input) {
     if ($input->value && !movie_tools::formats_string_to_array($input->value)) {
       // Input isn't empty, but doesn't parse correctly - it's invalid.
       $input->add_error("valid_custom_formats", true);

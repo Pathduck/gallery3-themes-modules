@@ -18,16 +18,16 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class batchtag_installer {
-  public static function install() {
+  static function install() {
     // Set the module's version number.
     module::set_version("batchtag", 1);
   }
 
-  public static function deactivate() {
+  static function deactivate() {
     site_status::clear("batchtag_needs_tag");
   }
 
-  public static function can_activate() {
+  static function can_activate() {
     $messages = [];
     if (!module::is_active("tag")) {
       $messages["warn"][] = t("The BatchTag module requires the Tags module.");
@@ -35,7 +35,7 @@ class batchtag_installer {
     return $messages;
   }
 
-  public static function uninstall() {
+  static function uninstall() {
     module::delete("batchtag");
   }
 }

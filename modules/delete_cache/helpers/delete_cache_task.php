@@ -18,7 +18,7 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class delete_cache_task_Core {
-  public static function available_tasks() {
+  static function available_tasks() {
     return [Task_Definition::factory()
                  ->callback("delete_cache_task::delete_cache")
                  ->name(t("Delete cache"))
@@ -27,7 +27,7 @@ class delete_cache_task_Core {
                  ];
   }
 
-  public static function delete_cache($task) {
+  static function delete_cache($task) {
     $start = microtime(true);
 
     $total = $task->get("total");

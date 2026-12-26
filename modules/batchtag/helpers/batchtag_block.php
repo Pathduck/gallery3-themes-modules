@@ -18,11 +18,11 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class batchtag_block_Core {
-  public static function get_site_list() {
+  static function get_site_list() {
     return ["batch_tag" => t("Batch Tag")];
   }
 
-  public static function get($block_id, $theme) {
+  static function get($block_id, $theme) {
     $block = "";
 
     // Only display on album pages that the user can edit.

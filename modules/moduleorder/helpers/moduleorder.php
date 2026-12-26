@@ -18,7 +18,7 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class moduleorder_Core {
-  public static function get_available_site_modules() {
+  static function get_available_site_modules() {
     return self::_get_modules();
   }
 
