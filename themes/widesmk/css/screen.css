@@ -20,7 +20,7 @@
 
 body, html {
   background-color: #111111;
-  color: #999999;
+  color: #bfbfbf;
   font-family: 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
@@ -90,7 +90,7 @@ a,
 a.ui-state-hover,
 input.ui-state-hover,
 button.ui-state-hover {
-  color: #999999 !important;
+  color: #bfbfbf !important;
   cursor: pointer !important;
   text-decoration: none;
   -moz-outline-style: none;
@@ -98,7 +98,7 @@ button.ui-state-hover {
 
 .g-menu a {
   background-color: #222222;
-  color: #999999 !important;
+  color: #bfbfbf !important;
   border-color: #444444;
   cursor: pointer !important;
   text-decoration: none;
@@ -176,7 +176,8 @@ textarea {
   border-top-color: #ccc;
   border-left-color: #ccc;
   clear: both;
-  color: #333;
+  color: #bfbfbf;
+  background: #444;
   width: 50%;
 }
 
@@ -416,8 +417,6 @@ td {
 #g-content {
   padding-left: 20px;
   position: relative;
-  -moz-box-sizing: border-box;
-  -webkit-box-sizing: border-box;
   box-sizing: border-box;
   width:100%;
   margin-right: 260px;
@@ -451,7 +450,8 @@ td {
 #g-banner #g-quick-search-form input[type='text'] {
   width: 17em;
   background-color: #444444;
-  color: #999999;
+  font-size: 100%;
+  color: #bfbfbf;
 }
 
 #g-content .g-block h2 {
@@ -1098,6 +1098,10 @@ div#g-action-status {
 
 .ac_loading {
   background: white url('../images/loading-small.gif') right center no-repeat !important;
+}
+
+ul.ui-autocomplete li.ui-menu-item {
+  background: #444;
 }
 
 /** *******************************************************************
