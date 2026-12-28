@@ -414,8 +414,8 @@ td {
 #g-content {
   padding-left: 20px;
   position: relative;
-  width:100%;
   box-sizing: border-box;
+  width: 100%;
 }
 
 #g-sidebar {

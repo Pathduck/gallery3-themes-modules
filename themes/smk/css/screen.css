@@ -414,8 +414,8 @@ td {
 #g-content {
   padding-left: 20px;
   position: relative;
-  width: 696px;
   box-sizing: border-box;
+  width: 696px;
 }
 
 #g-sidebar {
@@ -1125,6 +1125,10 @@ ul.ui-autocomplete li.ui-menu-item {
   #g-content {
     padding-left: 10px;
     width: auto;
+  }
+
+  #g-content #g-album-grid .g-item {
+    padding: .6em 4px;
   }
 
   #g-item img.g-resize,
