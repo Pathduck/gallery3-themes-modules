@@ -18,7 +18,7 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class reset_counts_event_Core {
-  static function site_menu($menu, $theme) {
+  public static function site_menu($menu, $theme) {
     $item = $theme->item();
 	$user = identity::active_user();
     if ($item && $item->is_album() && $user->admin) {
@@ -39,7 +39,7 @@ class reset_counts_event_Core {
     }
   }
 
-  static function context_menu($menu, $theme, $item) {
+  public static function context_menu($menu, $theme, $item) {
     $user = identity::active_user();
 	if ($user->admin) {
       if ($item->is_album()) {

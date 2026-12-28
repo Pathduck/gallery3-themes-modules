@@ -22,7 +22,7 @@ class movie_tools_Core {
    * Return an array containing all of the data for the optional movie formats.  This is used
    * many other places in the module.
    */
-  static function get_formats() {
+  public static function get_formats() {
     $data = [];
     $data["fp3"]     = ["name"  => t("Supported by Flowplayer 3"),
                              "desc"  => t("Formats that should be viewable with Gallery's standard movie player"),
@@ -80,7 +80,7 @@ class movie_tools_Core {
    * array("mp4" => "video/mp4", "webm" => "video/webm") if the string is formatted correctly;
    * return null if not.
    */
-  static function formats_string_to_array($input) {
+  public static function formats_string_to_array($input) {
     $format_strings = explode(",", $input);
     $formats = [];
 
@@ -105,7 +105,7 @@ class movie_tools_Core {
   /**
    * Return formats array as string, i.e. the inverse of the function above.
    */
-  static function formats_array_to_string($input) {
+  public static function formats_array_to_string($input) {
     $formats = [];
     if (!$input) {
       return [];
@@ -119,7 +119,7 @@ class movie_tools_Core {
   /**
    * Wrapper around formats_string_to_array() to convert straight to json and handle empty inputs.
    */
-  static function formats_string_to_json($input) {
+  public static function formats_string_to_json($input) {
     $array = movie_tools::formats_string_to_array($input);
     if ($array) {
       return json_encode($array);
@@ -131,7 +131,7 @@ class movie_tools_Core {
   /**
    * Wrapper around formats_array_to_string() to convert straight from json and handle empty inputs.
    */
-  static function formats_json_to_string($input) {
+  public static function formats_json_to_string($input) {
     if ($input) {
       return movie_tools::formats_array_to_string(json_decode($input, true));
     } else {

@@ -18,9 +18,9 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class reset_counts_installer {
-  static function deactivate() {
+  public static function deactivate() {
   }
-  static function upgrade($version) {
+  public static function upgrade($version) {
     if ($version < 2) {
       module::set_version("reset_counts", $version = 2);
     }

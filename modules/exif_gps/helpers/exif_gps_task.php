@@ -18,7 +18,7 @@
  * Foundation, Inc., 51 Franklin Street - Fifth Floor, Boston, MA  02110-1301, USA.
  */
 class exif_gps_task_Core {
-  static function available_tasks() {
+  public static function available_tasks() {
     // Automatically delete extra exif_coordinates whenever the maintance screen is loaded.
     db::build()
       ->delete("exif_coordinates")
@@ -35,7 +35,7 @@ class exif_gps_task_Core {
                  ->severity(log::SUCCESS)];
   }
 
-  static function update_gps_index($task) {
+  public static function update_gps_index($task) {
     $start = microtime(true);
 
     // Figure out the total number of photos in the database.
