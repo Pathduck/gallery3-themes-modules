@@ -1,5 +1,5 @@
 /**
- * Gallery 3 Wind Theme Screen Styles
+ * Gallery 3 SMK Theme Screen Styles
  *
  * @requires YUI reset, font, grids CSS
  *
@@ -19,7 +19,7 @@
  **********************************************************************/
 
 body, html {
-  background-color: #111111;
+  background-color: #111;
   color: #bfbfbf;
   font-family: 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
@@ -97,9 +97,9 @@ button.ui-state-hover {
 }
 
 .g-menu a {
-  background-color: #222222;
+  background-color: #222;
   color: #bfbfbf !important;
-  border-color: #444444;
+  border-color: #444;
   cursor: pointer !important;
   text-decoration: none;
   -moz-outline-style: none;
@@ -112,7 +112,7 @@ a:hover,
 
 .g-menu a:hover {
   text-decoration: none;
-  background-color: #111111;
+  background-color: #111;
 }
 
 #g-dialog #g-action-status li {
@@ -171,7 +171,7 @@ input[type="hidden"] {
 input.textbox,
 input[type="text"],
 input[type="password"],
-textarea {
+select, textarea {
   border: 1px solid #e8e8e8;
   border-top-color: #ccc;
   border-left-color: #ccc;
@@ -354,7 +354,7 @@ td {
  *********************************************************************/
 
 .g-block h2 {
-  background-color: #111111;
+  background-color: #111;
   padding: .3em .8em;
 }
 
@@ -395,8 +395,8 @@ td {
 /* View container ~~~~~~~~~~~~~~~~~~~~~~~~ */
 
 .g-view {
-  background-color: #222222;
-  border: 1px solid #444444;
+  background-color: #222;
+  border: 1px solid #444;
   border-bottom: none;
 }
 
@@ -407,8 +407,8 @@ td {
 }
 
 #g-banner {
-  background-color: #333333;
-  border-bottom: 1px solid #444444;
+  background-color: #333;
+  border-bottom: 1px solid #444;
   min-height: 5em;
   padding: 1em 20px;
   position: relative;
@@ -426,8 +426,8 @@ td {
 }
 
 #g-footer {
-  background-color: #333333;
-  border-top: 1px solid #444444;
+  background-color: #333;
+  border-top: 1px solid #444;
   margin-top: 20px;
   padding: 10px 20px;
 }
@@ -446,7 +446,7 @@ td {
 
 #g-banner #g-quick-search-form input[type='text'] {
   width: 17em;
-  background-color: #444444;
+  background-color: #444;
   font-size: 100%;
   color: #bfbfbf;
 }
@@ -477,8 +477,8 @@ td {
 }
 
 #g-content #g-album-grid .g-item {
-  background-color: #333333;
-  border: 1px solid #444444;
+  background-color: #333;
+  border: 1px solid #444;
   float: left;
   padding: .6em 8px;
   position: relative;
@@ -501,7 +501,7 @@ td {
 }
 
 #g-content #g-album-grid .g-album {
-  background-color: #333333;
+  background-color: #333;
 }
 
 #g-content #g-album-grid .g-album h2 span.g-album {
@@ -513,7 +513,7 @@ td {
 }
 
 #g-content #g-album-grid .g-hover-item {
-  background-color: #333333;
+  background-color: #333;
   border: 1px solid #000;
   position: absolute !important;
   z-index: 1000 !important;
@@ -591,12 +591,11 @@ td {
 }
 
 #g-permissions .g-breadcrumbs a {
-  border: 1px solid #fff;
+  border-bottom: 1px dotted #ccc;
 }
 
 #g-permissions .g-active a {
-  border: 1px solid #ddd;
-  background: #eee;
+  background: #222;
 }
 
 /** *******************************************************************
@@ -709,11 +708,11 @@ form .g-error {
 }
 
 .g-installed {
-  background-color: #eeeeee;
+  background-color: #eee;
 }
 
 .g-default {
-  background-color: #444444;
+  background-color: #444;
   font-weight: bold;
 }
 
@@ -827,7 +826,7 @@ form .g-error {
 .g-context-menu li a {
   display: block;
   line-height: 1.6em;
-  background-color: #222222;
+  background-color: #222;
 }
 
 .g-hover-item .g-context-menu {
@@ -1099,6 +1098,12 @@ div#g-action-status {
 
 ul.ui-autocomplete li.ui-menu-item {
   background: #444;
+}
+
+/* Dropzone CSS overrides ~~~~~~~~~~ */
+
+.dropzone {
+  background: #222 !important;
 }
 
 /** *******************************************************************
