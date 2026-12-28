@@ -415,9 +415,10 @@ td {
 }
 
 #g-content {
-  padding-left: 20px;
+  padding: 0 20px;
   position: relative;
   width: 696px;
+  box-sizing: border-box;
 }
 
 #g-sidebar {
@@ -446,9 +447,9 @@ td {
 
 #g-banner #g-quick-search-form input[type='text'] {
   width: 17em;
+  color: #bfbfbf;
   background-color: #444;
   font-size: 100%;
-  color: #bfbfbf;
 }
 
 #g-content .g-block h2 {
@@ -557,6 +558,11 @@ td {
   display: block;
   margin: 0 auto;
   max-width: 100%;
+}
+
+img.g-thumbnail,
+#g-item img.g-resize,
+#g-item #g-photo img {
   height: auto;
 }
 
@@ -1069,8 +1075,8 @@ div#g-action-status {
 
 #g-dialog .g-cancel {
   margin: 0 .3em;
-  padding: .2em;
   float: left;
+  padding: .2em;
 }
 
 #g-panel {

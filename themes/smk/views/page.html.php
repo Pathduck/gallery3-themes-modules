@@ -85,7 +85,7 @@
 
   <body <?= $theme->body_attributes() ?>>
     <?= $theme->page_top() ?>
-    <div id="doc3" class="yui-t5 g-view">
+    <div id="doc4" class="yui-t5 g-view">
       <?= $theme->site_status() ?>
       <div id="g-header" class="ui-helper-clearfix">
         <div id="g-banner">
