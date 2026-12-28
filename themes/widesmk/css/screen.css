@@ -415,7 +415,7 @@ td {
 }
 
 #g-content {
-  padding: 0 20px;
+  padding-left: 20px;
   position: relative;
   width:100%;
   box-sizing: border-box;
@@ -1102,6 +1102,10 @@ div#g-action-status {
   background: white url('../images/loading-small.gif') right center no-repeat !important;
 }
 
+input.ui-autocomplete-input {
+  border-radius: 5px;
+}
+
 ul.ui-autocomplete li.ui-menu-item {
   background: #444;
 }
@@ -1120,7 +1124,8 @@ ul.ui-autocomplete li.ui-menu-item {
 
 @media screen and (max-width: 974px) {
   #g-content {
-    padding: 0 10px;
+    padding-left: 10px;
+    width: auto;
   }
 
   #g-content #g-album-grid .g-item {
@@ -1181,8 +1186,8 @@ ul.ui-autocomplete li.ui-menu-item {
   }
 
   #g-content {
+    padding-left: 10px;
     margin-right: 0;
-    padding: 0 10px;
   }
 
   #g-sidebar {
