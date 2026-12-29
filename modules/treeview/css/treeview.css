@@ -13,7 +13,6 @@
     padding-bottom: 1.5em;
 }
 ul.g-treeview-albumnav {
-    color: white !important;
     padding-left: 1em;
 }
 li.g-treeview-album {
@@ -24,7 +23,7 @@ li.g-treeview-album {
 a.node .g-treeview-details,
 a.nodeSel .g-treeview-details {
     display: none;
-    background-color: #333333;
+    background-color: #333;
     padding: .6em .6em;
     text-align: center;
     font-size: 1em;
@@ -32,11 +31,8 @@ a.nodeSel .g-treeview-details {
 }
 .g-treeview-album .g-treeview-details .g-metadata,
 a.node .g-treeview-details .g-metadata {
-    color: #999999;
+    color: #999;
     white-space: normal;
-}
-.g-treeview-album a:hover, a.node:hover {
-    color: white !important;
 }
 .g-treeview-album a:hover .g-treeview-details,
 a.node:hover .g-treeview-details {
